@@ -1,3 +1,5 @@
+# Inhoudsopgave
+
 * :mag_right: [Analyseren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/1.-Analyseren)
 
 * 🎨 [Ontwerpen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/2.-Ontwerpen)
