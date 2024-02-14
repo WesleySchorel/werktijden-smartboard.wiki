@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-* 🔎 [Analyseren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/1.-Analyseren)
+* 🔎 [Analyseren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/1.-%F0%9F%94%8E-Analyseren)
 
 * 🎨 [Ontwerpen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/2.-Ontwerpen)
 
