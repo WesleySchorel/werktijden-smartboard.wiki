@@ -4,7 +4,7 @@
 
 * 🎨 [Ontwerpen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/2.-%F0%9F%8E%A8-Ontwerpen)
 
-* 🏗️ [Bouwen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/3.-Bouwen)
+* 🏗️ [Bouwen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/3.-%F0%9F%8F%97%EF%B8%8F-Bouwen)
 
 * 🌐 [Integreren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/4.-Integreren)
 
