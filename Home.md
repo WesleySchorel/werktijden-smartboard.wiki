@@ -8,4 +8,4 @@
 
 * 🌐 [Integreren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/4.-%F0%9F%8C%90-Integreren)
 
-* 🧪 [Testen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/5.-Testen)
+* 🧪 [Testen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/5.-%F0%9F%A7%AA-Testen)
