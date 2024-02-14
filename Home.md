@@ -2,7 +2,7 @@
 
 * 🔎 [Analyseren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/1.-%F0%9F%94%8E-Analyseren)
 
-* 🎨 [Ontwerpen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/2.-Ontwerpen)
+* 🎨 [Ontwerpen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/2.-%F0%9F%8E%A8-Ontwerpen)
 
 * 🏗️ [Bouwen](https://github.com/WesleySchorel/werktijden-smartboard/wiki/3.-Bouwen)
 
