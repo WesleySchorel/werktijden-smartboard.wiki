@@ -1,3 +1,5 @@
+Alle issues volgens de stappen uit de development lifecycle.
+
 <details>
 <summary>
 Actualiteit banner
