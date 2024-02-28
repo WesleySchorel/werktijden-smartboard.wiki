@@ -1,4 +1,4 @@
-# Inhoudsopgave
+# 📦 Inhoudsopgave
 
 * 🔎 [Analyseren](https://github.com/WesleySchorel/werktijden-smartboard/wiki/1.-%F0%9F%94%8E-Analyseren)
 
